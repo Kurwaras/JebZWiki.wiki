@@ -4,6 +4,8 @@ Wszelkie aktualności i info odnośnie wiki - [FAQ](https://www.wikiful.com/@Kur
 
 Serwer JebzWiki do kontaktu - https://discord.gg/PRsnbb9WZU 
 
+JebzWiki na Wikiful - https://www.wikiful.com/@Kurwaras/jebzwiki
+
 JebzWiki to społecznościowa wikia poświęcona historii, społeczności i subkulturze wytworzonej na internetowej stronie [Jbzd](https://www.wikiful.com/@Kurwaras/jebzwiki/jbzd-zalazek-artykulu). Od powstania wiosną 2020 skład zespołu się zmieniał, jednak projekt nadal trwa. Staramy się przedstawiać wydarzenia i procesy w sposób obiektywny, jednak nie jesteśmy nieomylni i wielokrotnie brakuje nam źródeł czy wiedzy w konkretnym temacie. Stąd gorąco zachęcamy do współpracy, przez dzielenie się wiedzą i wskazywania rzeczy wymagających poprawy.
 
 Jest to trzecia witryna internetowa na której prowadzony jest ten projekt. Oryginalna wikia na Fandomie działała od założenia przez 2 dzidowców z mikrobloga w kwietniu 2020, do grudnia 2021, gdy nagle moderacja serwisu nam ją usunęła. Od maja 2022 wikia była odtwarzana na stronie Wikiful. Rozwiązanie pierwotnie tymczasowe, przerodziło się w stałe, przy czym mocno niedoskonałe: edycja jest zablokowana przez właścicieli wikiful do max 5 osób - edytorów, tracąc swój społecznościowy w zamyśle charakter, w praktyce była zaś do tego edytowana przez jedną osobę (w związku z brakiem możliwości podglądu historii edycji na stronie). Minimalistyczny szablon strony także pozostawiał wiele do życzenia, choć przez lata udało się w praktyce w pełni odtworzyć starą wikię oraz dodać wiele ogólniejszych artykułów-syntez czy porządkujących. Wikia ta istnieje do dzisiaj.
