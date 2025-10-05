@@ -11,7 +11,7 @@ Jest to trzecia witryna internetowa na której prowadzony jest ten projekt. Oryg
 Ta, trzecia wersja wiki powstała 5 października 2025 celem przywrócenia społecznościowego charakteru projektu - tak by każdy chętny mógł do niej dodawać treści czy edytować (oczywiście z moderacją administracji jebzwiki, tak by unikać wandalizmów czy tworzenia opowieści dziwnych treści).
 <br>
 # Zespół JebzWiki
-Główny admin projektu, twórca odsłon wiki na Wikiful i Githubie (i piszący te słowa) <br>
+## Główny admin projektu, twórca odsłon wiki na Wikiful i Githubie (i piszący te słowa) <br>
 -Kurwaras aka Główny Edytor od (formalnie od 2025, de facto 2022)
  
 ## Admini serwera Discord JebzWiki <br>
