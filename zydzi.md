@@ -1,0 +1,1 @@
+to wszystko ich wina
