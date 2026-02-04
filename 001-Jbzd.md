@@ -11,9 +11,8 @@ kojarzoną z brakiem tabu/brakiem poprawności 
 politycznej i ogólnie pojętym czarnym humorem), która wykształciła się
 wśród użytkowników, a także stosunkowo   
 liberalnymi zasadami ze strony administracji.  
-   
-   
-Historia  
+      
+## Historia  
 Strona powstała w 2011 roku, od tej pory przeszła wiele zmian. Przede
 wszystkim przenoszono kontent nsfw do kolejno   
 powstających działów dedykowanych (od 2014), dodano własną sekcję
@@ -34,8 +33,7 @@ konkretne osobistości jak np. Tomasz Chadan, 
 AdamW, Chleb1234 czy Noszekresze, a zbiór aktywnie udzielającej się
 grupy użytkowników się poszerzał, ale i zmieniał.   
    
-   
-Społeczność  
+## Społeczność  
 Dzidowcy, bo tak nazywają się użytkownicy tej strony, utworzyli do
 pewnego stopnia własną subkulturę. Ugruntowały się   
 pewne zasady postępowania, zwyczaje i zwroty np. charakterystyczne
@@ -48,7 +46,7 @@ odwiedzane działy i typ aktywności, przez popularność i zżycie ze
 społecznością, to jednak ogół ma wiele cech   
 wspólnych. Na jbzd dominują mężczyźni, raczej młodsi (20-30 lat) i z
 poglądami przeważnie prawicowymi, często   
-wolnościowymi. Łatwo też traﬁć na osoby z specyﬁcznym światopoglądem jak
+wolnościowymi. Łatwo też traﬁć na osoby z specyficznym światopoglądem jak
 i fanatyków czy zwykłe trolle internetowe.  
    
 Z charakterystycznych elementów wyróżniających (choć nie dominujących w
@@ -57,9 +55,7 @@ komentarzach) można wymienić: czarny humor i brak tabu, cieszące się tu
 popularnością, podobnie sarkazm (który   
 jednak nie jest już tak dobrze wyczuwany w społeczności jak dawniej).   
 
-------------------------------------------------------------------------
-
-<span id="2"></span>Brak tu *RACZEJ* cenzury obrazoburczych czy
+Brak tu *RACZEJ* cenzury obrazoburczych czy
 niepoprawnych politycznie komentarzy i żartów. Przy czym ciężko tu
 nie   
 odnotować regularnego cytowania tekstów z Kapitana Bomby.  
@@ -77,8 +73,7 @@ samobójstwa. Pokutuję wręcz stereotyp 
 dzidowca - przegrywa, jednak zdaje się nie być tak prawdziwy jak się
 wydaje.  
    
-   
-Działy, elementy i funkcje na stronie  
+## Działy, elementy i funkcje na stronie  
 Flagową treść strony stanowi przede wszystkim kontent Strony Głównej.
 Jej przeglądanie było niemal zawsze   
 ogólnodostępne dla niezalogowanych (z ewentualnymi ograniczeniami
@@ -115,5 +110,3 @@ kontaktu z administracją.
    
 **Autor**: Główny edytor  
 **Ostatnia edycja**: 05.06.2025  
-
-------------------------------------------------------------------------
