@@ -1,11 +1,10 @@
-<span id="1"></span>Jbzd  
 Jbzd (dawniej jebzdzidy/jbzdy, potocznie dzida, dzidka) to strona
 internetowa o charakterze rozrywkowym, poświęcona   
 głównie humorowi (zazwyczaj w formie memów) wraz z sekcją komentarzy.
 Jej właścicielem jest Cube Investments   
 (właściciel m.in. Kwejka). Obrazki są publikowane głównie
-na Oczekujących (Poczekalnia), z których część traﬁa   
-następnie na Stronę Główną. W skład strony wchodzą także działy
+na [Oczekujących](https://github.com/Kurwaras/JebZWiki/wiki/065-poczekalniaoczekujce) (Poczekalnia), z których część traﬁa   
+następnie na [Stronę Główną](https://github.com/Kurwaras/JebZWiki/wiki/064-strona-gwna-jbzd-zalek). W skład strony wchodzą także działy
 NSFW, Mikroblog oraz parę mniejszych sekcji. JBZD   
 wyróżnia się na tle innych tego typu stron własną subkulturą (często
 kojarzoną z brakiem tabu/brakiem poprawności   
