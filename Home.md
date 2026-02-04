@@ -23,6 +23,13 @@ Ta, trzecia wersja wiki powstała 5 października 2025 celem przywrócenia społ
 ## Admini JebzWiki na Githubie <br> 
 -brak (chętni poszukiwani) <br>
 <br>
+## Edytorzy (collaborators) JebzWiki na Githubie (kategoria tymczasowa) <br> 
+-Misterchrząszcz
+
+-Buchmen
+
+-(kolejni chętni poszukiwani, wystarczy się zgłosić na jebzwikowym serwerze discord)
+
 ## Admini JebzWiki na Wikiful <br>
 -brak (chętni poszukiwani) <br>
 <br>
